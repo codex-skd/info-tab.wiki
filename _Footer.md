@@ -1,0 +1,1 @@
+Info TAB is a port of [Dimension Viewer](https://www.curseforge.com/minecraft/mc-mods/dimension-viewer) by Ewan Selkirk, released under the MIT License. Not affiliated with or endorsed by the original author.
