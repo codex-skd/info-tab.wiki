@@ -55,3 +55,7 @@ There is no config file to copy and nothing to enable in the world. Install it o
 - [AFK Detection](AFK-Detection) — what counts as activity, and how to change the timeout.
 - [Compatibility](Compatibility) — branch differences, multiplayer, limitations.
 - [Credits and License](Credits-and-License).
+
+---
+
+Info TAB is a port of [Dimension Viewer](https://www.curseforge.com/minecraft/mc-mods/dimension-viewer) by Ewan Selkirk, released under the MIT License. Not affiliated with or endorsed by the original author.
