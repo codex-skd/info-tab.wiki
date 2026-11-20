@@ -9,18 +9,24 @@ Issues: <https://github.com/codex-skd/info-tab/issues>
 
 ## Versions
 
-Six published branches. They are the same mod; pick the one that matches your Minecraft version.
+Twelve builds: three loaders on four Minecraft versions. They are the same mod; pick the one that matches your Minecraft version and loader.
 
 | Minecraft | Loader | Info TAB | Branch |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.259 | 1.0.1 | `minecraft/1.21.1/neoforge-21.1.259/main` |
-| 26.1.2 | NeoForge 26.1.2.76 | 1.0.7 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
-| 26.2 | NeoForge 26.2.0.57 | 1.1.0 | `minecraft/26.2/neoforge-26.2.0.57/main` |
-| 26.2 | NeoForge 26.2.0.37-beta | 1.0.1 | `minecraft/26.2/neoforge-26.2.0.32-beta/main` |
-| 26.2 | NeoForge 26.2.0.37-beta | 1.0.2 | `minecraft/26.2/neoforge-26.2.0.37-beta/main` |
-| 26.2 | NeoForge 26.2.0.45-beta | 1.0.3 | `minecraft/26.2/neoforge-26.2.0.45-beta/main` |
+| 1.21.1 | NeoForge 21.1.259 | 1.0.4 | `minecraft/1.21.1/neoforge-21.1.259/main` |
+| 1.21.1 | Forge 52.1.16 | 0.0.0-beta.4 | `minecraft/1.21.1/forge-52.1.16/main` |
+| 1.21.1 | Fabric 0.19.5 + Fabric API 0.116.17 | 0.0.0-beta.4 | `minecraft/1.21.1/fabric-0.19.5/main` |
+| 26.1.2 | NeoForge 26.1.2.76 | 1.0.10 | `minecraft/26.1.2/neoforge-26.1.2.76/main` |
+| 26.1.2 | Forge 64.1.4 | 0.0.0-beta.4 | `minecraft/26.1.2/forge-64.1.4/main` |
+| 26.1.2 | Fabric 0.19.5 + Fabric API 0.155.3 | 0.0.0-beta.4 | `minecraft/26.1.2/fabric-0.19.5/main` |
+| 26.2 | NeoForge 26.2.0.57 | 1.1.3 | `minecraft/26.2/neoforge-26.2.0.57/main` |
+| 26.2 | Forge 65.1.4 | 0.0.0-beta.4 | `minecraft/26.2/forge-65.1.4/main` |
+| 26.2 | Fabric 0.19.5 + Fabric API 0.161.0 | 0.0.0-beta.4 | `minecraft/26.2/fabric-0.19.5/main` |
+| 26.3 | NeoForge 26.3.0.26-beta | 0.0.0-beta.4 | `minecraft/26.3/neoforge-26.3.0.26-beta/main` |
+| 26.3 | Forge 66.0.11 | 0.0.0-beta.4 | `minecraft/26.3/forge-66.0.11/main` |
+| 26.3 | Fabric 0.19.5 + Fabric API 0.161.0 | 0.0.0-beta.4 | `minecraft/26.3/fabric-0.19.5/main` |
 
-The three beta branches are **behaviourally identical to the 26.2 branch** — they exist so you can stay on an older NeoForge build. Their `src/` trees are byte-identical to each other and to 26.2; only the packaged NeoForge version differs. So if you are on 26.2, use the newest branch you can install and ignore this list.
+Older NeoForge 26.2 builds (`neoforge-26.2.0.32-beta`, `-37-beta`, `-45-beta`, Info TAB 1.0.1 to 1.0.3) remain on CurseForge for players stuck on an older NeoForge; they behave like the 26.2 build.
 
 ## What it does
 
@@ -37,14 +43,15 @@ There is no config file to copy and nothing to enable in the world. Install it o
 
 | | |
 | --- | --- |
-| Minecraft | 1.21.1, or 26.1.2, or 26.2 |
-| NeoForge | matches your Minecraft version (see the table above) |
+| Minecraft | 1.21.1, 26.1.2, 26.2 or 26.3 |
+| Loader | NeoForge, Forge or Fabric, matching your Minecraft version (see the table above) |
 | Java | 21 on 1.21.1, 25 on the 26.x lines |
-| Dependencies | **none** |
+| Dependencies | **none** on NeoForge and Forge; **Fabric API** on Fabric |
+| Languages | English, Spanish (Spain and Mexico), Portuguese (Brazil), French, German, Italian, Russian, Polish, Japanese, Korean, Simplified Chinese and Traditional Chinese |
 
 ## Important before you install
 
-**The client is required.** A client without Info TAB cannot connect to a server that has it. The mod registers its network channel as required on both sides, so there is no way to join without it. See [Compatibility](Compatibility).
+**Install it on the client too.** On NeoForge a client without Info TAB cannot connect to a server that has it: the mod registers its network channel as required on both sides. On every loader the `[AFK]` name tag and the input-based AFK detection are client-side code. See [Compatibility](Compatibility).
 
 ## Where to start
 
@@ -53,7 +60,7 @@ There is no config file to copy and nothing to enable in the world. Install it o
 - [Commands](Commands) — the `/infotab` tree. Every player can use it.
 - [Colours and Format](Colours-and-Format) — the four format tokens and the colour rules.
 - [AFK Detection](AFK-Detection) — what counts as activity, and how to change the timeout.
-- [Compatibility](Compatibility) — branch differences, multiplayer, limitations.
+- [Compatibility](Compatibility) — loader and branch differences, multiplayer, limitations.
 - [Credits and License](Credits-and-License).
 
 ---

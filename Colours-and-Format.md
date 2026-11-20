@@ -1,6 +1,6 @@
 # Colours and Format
 
-> Applies to all six Info TAB branches.
+> Applies to every Info TAB build (Fabric, Forge and NeoForge, on Minecraft 1.21.1, 26.1.2, 26.2 and 26.3).
 
 ## The default
 

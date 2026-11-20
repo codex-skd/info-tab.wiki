@@ -1,19 +1,19 @@
 # Compatibility
 
-> Applies to all six Info TAB branches.
+> Applies to every Info TAB build (Fabric, Forge and NeoForge, on Minecraft 1.21.1, 26.1.2, 26.2 and 26.3).
 
 ## Loaders
 
 | Loader | Supported |
 | --- | --- |
 | NeoForge | Yes |
-| Fabric | No |
+| Forge | Yes |
+| Fabric | Yes (requires Fabric API) |
 | Quilt | No |
-| Forge | No |
 
 ## Dependencies
 
-**None.** Info TAB depends only on NeoForge itself. There are no optional integrations and nothing to install alongside it.
+**None** on NeoForge and Forge. On Fabric, **Fabric API** is required. There are no optional integrations.
 
 ## Client and server
 
@@ -42,28 +42,27 @@ This is the one compatibility difference that can bite you:
 | 1.21.1 | `[1.21.1,1.22)` — **any 1.21.x** |
 | 26.1.2 | `[26.1.2]` — exactly 26.1.2 |
 | 26.2 and the three betas | `[26.2]` — exactly 26.2 |
+| 26.3 | exactly 26.3 |
 
 The 1.21.1 branch accepts any 1.21.x release. The 26.x branches pin an exact version and will refuse to load on any other.
 
-## The six branches compared
+## The builds compared
 
-Behaviourally there are only **three** variants, not six. The three beta branches have **byte-identical source trees** to each other and to the 26.2 branch; they exist purely so you can stay on an older NeoForge build.
-
-Everything below is **identical on all six branches**: the config schema, defaults and ranges; the whole `/infotab` tree and its permission behaviour; the four format tokens and the parser; colour resolution and the accepted colour values; AFK detection; the network payload; the absence of keybinds; and the dependency list.
+All twelve builds share the same behaviour: config options, defaults and ranges; the whole `/infotab` tree and its permission behaviour; the four format tokens; colour resolution; AFK detection; and the absence of keybinds.
 
 The real differences:
 
-| | 1.21.1 | 26.1.2 | 26.2 and the betas |
+| | NeoForge | Forge | Fabric |
 | --- | --- | --- | --- |
-| Java | 21 | 25 | 25 |
-| Accepted Minecraft versions | any 1.21.x | exactly 26.1.2 | exactly 26.2 |
-| **Spanish `es_es` translation** | **yes** | **no** | **no** |
+| Config file | `config/info_tab-common.toml` | `config/info_tab-common.toml` | `config/info_tab.json` |
+| In-game config screen | yes | no | no |
+| Extra dependency | none | none | Fabric API |
 
-### The Spanish translation is only on 1.21.1
+Java is 21 on 1.21.1 and 25 on the 26.x lines.
 
-Of the six branches, **only the 1.21.1 one ships an `es_es` translation** — a complete one-to-one Spanish translation of all 21 configuration-screen labels. On 26.1.2 and 26.2 a Spanish client sees the config screen in English.
+### Translations
 
-That is the single most noticeable difference between the branches for a Spanish-speaking player.
+Since NeoForge 1.0.4 / 1.0.10 / 1.1.3 and 0.0.0-beta.4 on the other builds, every build ships the same **12 languages**: English, Spanish (Spain and Mexico), Portuguese (Brazil), French, German, Italian, Russian, Polish, Japanese, Korean, Simplified Chinese and Traditional Chinese. They cover the 21 labels of the config screen, so for now they are visible only on NeoForge. The `/infotab` command output and the `[AFK]` prefix are English literals on every build.
 
 ### Differences that do not change behaviour
 

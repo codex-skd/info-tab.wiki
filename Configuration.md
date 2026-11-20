@@ -1,6 +1,6 @@
 # Configuration
 
-> Applies to all six Info TAB branches. The options, defaults and ranges are identical on all of them.
+> Applies to every Info TAB build (Fabric, Forge and NeoForge, on Minecraft 1.21.1, 26.1.2, 26.2 and 26.3). The options, defaults and ranges are identical on all of them; only the file format and location differ per loader (see below).
 
 ## The config file
 
@@ -8,11 +8,11 @@
 <gamedir>/config/info_tab-common.toml
 ```
 
-It is a **common** config, in TOML format. On a server it is the server's copy that counts: its values are authoritative and synced to clients.
+On NeoForge and Forge it is a **common** config, in TOML format. On Fabric the same options are stored as JSON in `<gamedir>/config/info_tab.json`, created with the defaults on first launch. On a server it is the server's copy that counts: its values are authoritative and synced to clients.
 
 ## In-game screen
 
-*Mods → Info TAB → Config*. Covers the boolean options and the colours. The AFK timeout is the one setting it does not expose — see below.
+NeoForge only: *Mods → Info TAB → Config*. Forge and Fabric have no config screen yet. The screen is translated into the 12 languages listed in [Compatibility](Compatibility). Covers the boolean options and the colours. The AFK timeout is the one setting it does not expose — see below.
 
 ## Options
 
