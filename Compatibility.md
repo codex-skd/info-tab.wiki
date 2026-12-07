@@ -62,7 +62,7 @@ Java is 21 on 1.21.1 and 25 on the 26.x lines.
 
 ### Translations
 
-Since NeoForge 1.0.4 / 1.0.10 / 1.1.3 and 0.0.0-beta.4 on the other builds, every build ships the same **12 languages**: English, Spanish (Spain and Mexico), Portuguese (Brazil), French, German, Italian, Russian, Polish, Japanese, Korean, Simplified Chinese and Traditional Chinese. They cover the 21 labels of the config screen, so for now they are visible only on NeoForge. The `/infotab` command output and the `[AFK]` prefix are English literals on every build.
+Since NeoForge 1.0.4 / 1.0.10 / 1.1.3 and 0.0.0-beta.4 on the other builds, every build ships the same **12 languages**: English, Spanish (Spain and Mexico), Portuguese (Brazil), French, German, Italian, Russian, Polish, Japanese, Korean, Simplified Chinese and Traditional Chinese. They cover the 21 labels of the config screen (visible only on NeoForge), the `/infotab` command messages and the `[AFK]` prefix. Since NeoForge 1.0.5 / 1.0.11 / 1.1.4 / 0.0.0-beta.6 and 0.0.0-beta.5 on the other builds, the command messages and the prefix are translatable too; a vanilla client without the mod sees the English text.
 
 ### Differences that do not change behaviour
 

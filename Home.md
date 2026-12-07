@@ -13,18 +13,18 @@ Twelve builds: three loaders on four Minecraft versions. They are the same mod; 
 
 | Minecraft | Loader | Info TAB | Branch |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.259 | 1.0.4 | `minecraft/1.21.1/neoforge-21.1.259/main` |
-| 1.21.1 | Forge 52.1.16 | 0.0.0-beta.4 | `minecraft/1.21.1/forge-52.1.16/main` |
-| 1.21.1 | Fabric 0.19.5 + Fabric API 0.116.17 | 0.0.0-beta.4 | `minecraft/1.21.1/fabric-0.19.5/main` |
-| 26.1.2 | NeoForge 26.1.2.76 | 1.0.10 | `minecraft/26.1.2/neoforge-26.1.2.76/main` |
-| 26.1.2 | Forge 64.1.4 | 0.0.0-beta.4 | `minecraft/26.1.2/forge-64.1.4/main` |
-| 26.1.2 | Fabric 0.19.5 + Fabric API 0.155.3 | 0.0.0-beta.4 | `minecraft/26.1.2/fabric-0.19.5/main` |
-| 26.2 | NeoForge 26.2.0.57 | 1.1.3 | `minecraft/26.2/neoforge-26.2.0.57/main` |
-| 26.2 | Forge 65.1.4 | 0.0.0-beta.4 | `minecraft/26.2/forge-65.1.4/main` |
-| 26.2 | Fabric 0.19.5 + Fabric API 0.161.0 | 0.0.0-beta.4 | `minecraft/26.2/fabric-0.19.5/main` |
-| 26.3 | NeoForge 26.3.0.26-beta | 0.0.0-beta.4 | `minecraft/26.3/neoforge-26.3.0.26-beta/main` |
-| 26.3 | Forge 66.0.11 | 0.0.0-beta.4 | `minecraft/26.3/forge-66.0.11/main` |
-| 26.3 | Fabric 0.19.5 + Fabric API 0.161.0 | 0.0.0-beta.4 | `minecraft/26.3/fabric-0.19.5/main` |
+| 1.21.1 | NeoForge 21.1.259 | 1.0.5 | `minecraft/1.21.1/neoforge-21.1.259/main` |
+| 1.21.1 | Forge 52.1.16 | 0.0.0-beta.5 | `minecraft/1.21.1/forge-52.1.16/main` |
+| 1.21.1 | Fabric 0.19.5 + Fabric API 0.116.17 | 0.0.0-beta.5 | `minecraft/1.21.1/fabric-0.19.5/main` |
+| 26.1.2 | NeoForge 26.1.2.76 | 1.0.11 | `minecraft/26.1.2/neoforge-26.1.2.76/main` |
+| 26.1.2 | Forge 64.1.4 | 0.0.0-beta.5 | `minecraft/26.1.2/forge-64.1.4/main` |
+| 26.1.2 | Fabric 0.19.5 + Fabric API 0.155.3 | 0.0.0-beta.5 | `minecraft/26.1.2/fabric-0.19.5/main` |
+| 26.2 | NeoForge 26.2.0.57 | 1.1.4 | `minecraft/26.2/neoforge-26.2.0.57/main` |
+| 26.2 | Forge 65.1.4 | 0.0.0-beta.5 | `minecraft/26.2/forge-65.1.4/main` |
+| 26.2 | Fabric 0.19.5 + Fabric API 0.161.0 | 0.0.0-beta.5 | `minecraft/26.2/fabric-0.19.5/main` |
+| 26.3 | NeoForge 26.3.0.115 | 0.0.0-beta.6 | `minecraft/26.3/neoforge-26.3.0.115/main` |
+| 26.3 | Forge 66.0.11 | 0.0.0-beta.5 | `minecraft/26.3/forge-66.0.11/main` |
+| 26.3 | Fabric 0.19.5 + Fabric API 0.161.0 | 0.0.0-beta.5 | `minecraft/26.3/fabric-0.19.5/main` |
 
 Older NeoForge 26.2 builds (`neoforge-26.2.0.32-beta`, `-37-beta`, `-45-beta`, Info TAB 1.0.1 to 1.0.3) remain on CurseForge for players stuck on an older NeoForge; they behave like the 26.2 build.
 
