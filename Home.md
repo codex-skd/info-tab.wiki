@@ -9,10 +9,12 @@ Issues: <https://github.com/codex-skd/info-tab/issues>
 
 ## Versions
 
-Twelve builds: three loaders on four Minecraft versions. They are the same mod; pick the one that matches your Minecraft version and loader.
+Fourteen builds: three loaders on four Minecraft versions, plus Forge and Fabric on 1.20.1 (there is no NeoForge for 1.20.1). They are the same mod; pick the one that matches your Minecraft version and loader.
 
 | Minecraft | Loader | Info TAB | Branch |
 | --- | --- | --- | --- |
+| 1.20.1 | Forge 47.4.23 | 0.0.0-beta.1 | `minecraft/1.20.1/forge-47.4.23/main` |
+| 1.20.1 | Fabric 0.19.5 + Fabric API 0.92.6 | 0.0.0-beta.1 | `minecraft/1.20.1/fabric-0.19.5/main` |
 | 1.21.1 | NeoForge 21.1.259 | 1.0.5 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 | 1.21.1 | Forge 52.1.16 | 0.0.0-beta.5 | `minecraft/1.21.1/forge-52.1.16/main` |
 | 1.21.1 | Fabric 0.19.5 + Fabric API 0.116.17 | 0.0.0-beta.5 | `minecraft/1.21.1/fabric-0.19.5/main` |
@@ -43,9 +45,9 @@ There is no config file to copy and nothing to enable in the world. Install it o
 
 | | |
 | --- | --- |
-| Minecraft | 1.21.1, 26.1.2, 26.2 or 26.3 |
+| Minecraft | 1.20.1, 1.21.1, 26.1.2, 26.2 or 26.3 |
 | Loader | NeoForge, Forge or Fabric, matching your Minecraft version (see the table above) |
-| Java | 21 on 1.21.1, 25 on the 26.x lines |
+| Java | 17 on 1.20.1, 21 on 1.21.1, 25 on the 26.x lines |
 | Dependencies | **none** on NeoForge and Forge; **Fabric API** on Fabric |
 | Languages | English, Spanish (Spain and Mexico), Portuguese (Brazil), French, German, Italian, Russian, Polish, Japanese, Korean, Simplified Chinese and Traditional Chinese |
 

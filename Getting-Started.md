@@ -1,16 +1,16 @@
 # Getting Started
 
-> Applies to every Info TAB build (Fabric, Forge and NeoForge, on Minecraft 1.21.1, 26.1.2, 26.2 and 26.3). Pick the one that matches your Minecraft version and loader; see the table in [Home](Home).
+> Applies to every Info TAB build (Fabric, Forge and NeoForge, on Minecraft 1.20.1, 1.21.1, 26.1.2, 26.2 and 26.3). Pick the one that matches your Minecraft version and loader; see the table in [Home](Home).
 
 ## Requirements
 
 | | |
 | --- | --- |
-| Minecraft | 1.21.1, 26.1.2, 26.2 or 26.3 |
+| Minecraft | 1.20.1, 1.21.1, 26.1.2, 26.2 or 26.3 |
 | NeoForge | 21.1.259+ / 26.1.2.76+ / 26.2.0.57+ / 26.3.0.26-beta+ |
 | Forge | 52.1.16+ / 64.1.4+ / 65.1.4+ / 66.0.11+ |
 | Fabric | Loader 0.19.5+ with Fabric API (0.116.17+ / 0.155.3+ / 0.161.0+ / 0.161.0+) |
-| Java | 21 on 1.21.1, 25 on the 26.x lines |
+| Java | 17 on 1.20.1, 21 on 1.21.1, 25 on the 26.x lines |
 | Dependencies | none on NeoForge and Forge; Fabric API on Fabric |
 
 There is no Quilt build.

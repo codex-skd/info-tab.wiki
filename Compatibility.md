@@ -1,6 +1,6 @@
 # Compatibility
 
-> Applies to every Info TAB build (Fabric, Forge and NeoForge, on Minecraft 1.21.1, 26.1.2, 26.2 and 26.3).
+> Applies to every Info TAB build (Fabric, Forge and NeoForge, on Minecraft 1.20.1, 1.21.1, 26.1.2, 26.2 and 26.3).
 
 ## Loaders
 
@@ -39,6 +39,7 @@ This is the one compatibility difference that can bite you:
 
 | Branch | Accepted Minecraft versions |
 | --- | --- |
+| 1.20.1 | `[1.20.1,1.21)` — **any 1.20.1 build** |
 | 1.21.1 | `[1.21.1,1.22)` — **any 1.21.x** |
 | 26.1.2 | `[26.1.2]` — exactly 26.1.2 |
 | 26.2 and the three betas | `[26.2]` — exactly 26.2 |
@@ -48,7 +49,7 @@ The 1.21.1 branch accepts any 1.21.x release. The 26.x branches pin an exact ver
 
 ## The builds compared
 
-All twelve builds share the same behaviour: config options, defaults and ranges; the whole `/infotab` tree and its permission behaviour; the four format tokens; colour resolution; AFK detection; and the absence of keybinds.
+All fourteen builds share the same behaviour: config options, defaults and ranges; the whole `/infotab` tree and its permission behaviour; the four format tokens; colour resolution; AFK detection; and the absence of keybinds.
 
 The real differences:
 
@@ -58,7 +59,7 @@ The real differences:
 | In-game config screen | yes | no | no |
 | Extra dependency | none | none | Fabric API |
 
-Java is 21 on 1.21.1 and 25 on the 26.x lines.
+Java is 17 on 1.20.1, 21 on 1.21.1 and 25 on the 26.x lines.
 
 ### Translations
 
@@ -70,7 +71,7 @@ The branches also differ in ways that are purely internal, and are listed here o
 
 - The 26.1.2 branch parses colours with a different API call than the other five. It accepts exactly the same values and falls back to gold in the same cases.
 - API renames between Minecraft versions: the screen accessor, the packet-send helper, the name-tag event split, and the resource-location class all differ per version. Same behaviour.
-- `pack.mcmeta` declares pack format 34 on 1.21.1 and 8 on the 26.x branches. Resource metadata only.
+- `pack.mcmeta` declares pack format 15 on 1.20.1, 34 on 1.21.1 and 8 on the 26.x branches. Resource metadata only.
 - JAR naming differs, and the 26.2.0.32-beta branch packs without the loader version in the filename. None of this affects the installed mod.
 
 ## Known limitations

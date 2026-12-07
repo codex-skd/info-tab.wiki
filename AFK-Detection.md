@@ -1,6 +1,6 @@
 # AFK Detection
 
-> Applies to every Info TAB build (Fabric, Forge and NeoForge, on Minecraft 1.21.1, 26.1.2, 26.2 and 26.3). The AFK system works the same on all of them.
+> Applies to every Info TAB build (Fabric, Forge and NeoForge, on Minecraft 1.20.1, 1.21.1, 26.1.2, 26.2 and 26.3). The AFK system works the same on all of them.
 
 ## What it does
 
