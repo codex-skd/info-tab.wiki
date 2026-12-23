@@ -15,6 +15,7 @@ Fourteen builds: three loaders on four Minecraft versions, plus Forge and Fabric
 | --- | --- | --- | --- |
 | 1.20.1 | Forge 47.4.23 | 0.0.0-beta.1 | `minecraft/1.20.1/forge-47.4.23/main` |
 | 1.20.1 | Fabric 0.19.5 + Fabric API 0.92.6 | 0.0.0-beta.1 | `minecraft/1.20.1/fabric-0.19.5/main` |
+| 1.19.2 | Forge 43.2.3 | 0.0.0-beta.2 | — |
 | 1.21.1 | NeoForge 21.1.259 | 1.0.5 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 | 1.21.1 | Forge 52.1.16 | 0.0.0-beta.5 | `minecraft/1.21.1/forge-52.1.16/main` |
 | 1.21.1 | Fabric 0.19.5 + Fabric API 0.116.17 | 0.0.0-beta.5 | `minecraft/1.21.1/fabric-0.19.5/main` |
